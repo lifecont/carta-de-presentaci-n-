@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tarjeta de contacto corporativa de Vizión Contable">
+  <title>Vizión Contable | Contacto 971</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <article class="card" aria-label="Tarjeta de presentación de Vizión Contable, teléfono +51 971 373 538">
+      <header>
+        <img src="assets/vizion-logo.png" alt="Logotipo oficial de Vizión Contable">
+        <h1>Vizión Contable</h1>
+        <p>Tarjeta de contacto corporativa</p>
+      </header>
+
+      <nav aria-label="Datos de contacto y redes sociales">
+        <a class="contact-button" href="https://wa.me/51971373538?text=Hola%20Vizi%C3%B3n%20Contable%2C%20quisiera%20realizar%20una%20consulta." target="_blank" rel="noreferrer">
+          <span class="icon"><svg class="outline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21Z"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></span>
+          <span class="label"><strong>WhatsApp</strong><small>+51 971 373 538</small></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a class="contact-button" href="tel:+51971373538">
+          <span class="icon"><svg class="outline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span>
+          <span class="label"><strong>Llamar</strong><small>+51 971 373 538</small></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a class="contact-button" href="https://vizioncontable.pe/" target="_blank" rel="noreferrer">
+          <span class="icon"><svg class="outline-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.3 3 14.7 0 18M12 3c-3 3.3-3 14.7 0 18"/></svg></span>
+          <span class="label"><strong>Página web</strong><small>vizioncontable.pe</small></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a class="contact-button" href="https://www.tiktok.com/@vizioncontable" target="_blank" rel="noreferrer">
+          <span class="icon"><svg class="solid-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4v10.2a4.2 4.2 0 1 1-3.4-4.1v3a1.4 1.4 0 1 0 .6 1.1V4h2.8c.3 1.9 1.4 3.1 3.5 3.5v2.8A6.8 6.8 0 0 1 14 9.1"/></svg></span>
+          <span class="label"><strong>TikTok</strong><small>@vizioncontable</small></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+
+        <a class="contact-button" href="https://www.facebook.com/vizioncontable" target="_blank" rel="noreferrer">
+          <span class="icon"><svg class="solid-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h2.8l.4-3H14V8.1c0-.9.3-1.5 1.6-1.5H17V4a19 19 0 0 0-2.3-.2c-2.3 0-3.8 1.4-3.8 4V10H8.4v3H11v8"/></svg></span>
+          <span class="label"><strong>Facebook</strong><small>Vizión Contable</small></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+      </nav>
+
+      <footer>VIZIÓN CONTABLE</footer>
+    </article>
+  </main>
+</body>
+</html>
